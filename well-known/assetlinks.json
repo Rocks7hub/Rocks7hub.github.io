@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.rocks7hub.twa",
-        "sha256_cert_fingerprints": ["30:5D:43:F5:E7:AF:2D:5B:73:B0:40:A7:89:E6:44:5A:C4:E8:CA:B9:E9:04:9F:C5:7A:D3:BC:03:65:45:EA:8B"]
-      }
-    }]
